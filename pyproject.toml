@@ -11,7 +11,7 @@ packages = [
 
 [tool.poetry.dependencies]
 python = ">=3.11,<4.0.0"
-langgraph = ">=0.2.67"
+langgraph = "^0.6.7"
 python-dotenv = ">=1.0.1"
 langgraph-sdk = ">=0.1.51"
 pytest = "^8.3.4"
@@ -19,6 +19,7 @@ pytest = "^8.3.4"
 [tool.poetry.group.dev.dependencies]
 mypy = ">=1.11.1"
 ruff = ">=0.6.1"
+langgraph-cli = {extras = ["inmem"], version = "^0.4.2"}
 
 [build-system]
 requires = ["poetry-core"]

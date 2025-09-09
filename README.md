@@ -23,16 +23,10 @@ Then, install the dependencies:
 poetry install
 ```
 
-Next, install the [LangGraph CLI](https://langchain-ai.github.io/langgraph/cloud/reference/cli/) if not already installed. We're installing the in-memory version so we can run the LangGraph server without Docker.
-
-```bash
-pip install -U "langgraph-cli[inmem]"
-```
-
 After this, we can start the LangGraph server:
 
 ```bash
-langgraph dev
+poetry run langgraph dev
 ```
 
 This may take a second to start. Once the server is running, it should open a new browser tab to the LangGraph Studio through LangSmith. If this does not happen automatically, visit this URL:
